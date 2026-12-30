@@ -1,16 +1,16 @@
 import { and, asc, eq, gt, inArray, isNull, lte, or, sql } from "drizzle-orm";
-import { getDb } from "@mailflare/plugin-sdk/host/db";
-import { contacts, davCards, davCollections } from "@mailflare/plugin-sdk/host/db/schema";
-import { containsLike } from "@mailflare/plugin-sdk/host/db/sql";
-import { isMissingColumnError, isMissingTableError, isUniqueConstraintError } from "@mailflare/plugin-sdk/host/lib/database-errors";
-import { isDavAddress } from "@mailflare/plugin-sdk/host/lib/dav/address";
+import { getDb } from "@genius/workspace-plugin-sdk/host/db";
+import { contacts, davCards, davCollections } from "@genius/workspace-plugin-sdk/host/db/schema";
+import { containsLike } from "@genius/workspace-plugin-sdk/host/db/sql";
+import { isMissingColumnError, isMissingTableError, isUniqueConstraintError } from "@genius/workspace-plugin-sdk/host/lib/database-errors";
+import { isDavAddress } from "@genius/workspace-plugin-sdk/host/lib/dav/address";
 import { buildCard } from "./card-edit";
 import { parseCard } from "./card-parse";
 import { cardUsage, MAX_CARDS } from "./card-store";
-import { addressBookCollectionId } from "@mailflare/plugin-sdk/host/lib/dav/changes";
+import { addressBookCollectionId } from "@genius/workspace-plugin-sdk/host/lib/dav/changes";
 import { ownAddresses } from "./contact-mirror";
-import { getDavSwitches } from "@mailflare/plugin-sdk/host/lib/dav/settings";
-import { MAX_CARD_BYTES } from "@mailflare/plugin-sdk/host/lib/dav/writes";
+import { getDavSwitches } from "@genius/workspace-plugin-sdk/host/lib/dav/settings";
+import { MAX_CARD_BYTES } from "@genius/workspace-plugin-sdk/host/lib/dav/writes";
 
 /**
  * Seeding (spec 8.4): a user's manual contacts become cards, so turning CalDAV/CardDAV on brings the existing ones along.

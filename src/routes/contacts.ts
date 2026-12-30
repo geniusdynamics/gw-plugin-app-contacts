@@ -1,21 +1,21 @@
-import { recordActivity } from "@mailflare/plugin-sdk/host/lib/activity/record";
+import { recordActivity } from "@genius/workspace-plugin-sdk/host/lib/activity/record";
 import { NextResponse } from "next/server";
 import { and, eq } from "drizzle-orm";
-import { getDb } from "@mailflare/plugin-sdk/host/db";
-import { contacts } from "@mailflare/plugin-sdk/host/db/schema";
-import { requireUser } from "@mailflare/plugin-sdk/host/lib/auth/cookies";
-import { deleteAvatarImages } from "@mailflare/plugin-sdk/host/lib/avatar-images";
-import { getEnv } from "@mailflare/plugin-sdk/host/lib/cloudflare";
-import { normalizeEmailAddress } from "@mailflare/plugin-sdk/host/lib/email/address";
-import { importGravatarAvatar } from "@mailflare/plugin-sdk/host/lib/contacts/gravatar";
+import { getDb } from "@genius/workspace-plugin-sdk/host/db";
+import { contacts } from "@genius/workspace-plugin-sdk/host/db/schema";
+import { requireUser } from "@genius/workspace-plugin-sdk/host/lib/auth/cookies";
+import { deleteAvatarImages } from "@genius/workspace-plugin-sdk/host/lib/avatar-images";
+import { getEnv } from "@genius/workspace-plugin-sdk/host/lib/cloudflare";
+import { normalizeEmailAddress } from "@genius/workspace-plugin-sdk/host/lib/email/address";
+import { importGravatarAvatar } from "@genius/workspace-plugin-sdk/host/lib/contacts/gravatar";
 import { mirrorContactDeleted, mirrorContactSaved } from "../dav/contact-hooks";
-import { getMailboxAccessLevel } from "@mailflare/plugin-sdk/host/lib/mailboxes/access";
-import { getPersonalIdentityForAddress, syncPersonalIdentity } from "@mailflare/plugin-sdk/host/lib/profile/sync";
-import { parseAddress } from "@mailflare/plugin-sdk/host/lib/utils";
+import { getMailboxAccessLevel } from "@genius/workspace-plugin-sdk/host/lib/mailboxes/access";
+import { getPersonalIdentityForAddress, syncPersonalIdentity } from "@genius/workspace-plugin-sdk/host/lib/profile/sync";
+import { parseAddress } from "@genius/workspace-plugin-sdk/host/lib/utils";
 import type { ContactRequestInput } from "./types";
 import { addressesSeenInMailbox, CONTACTS_LIST_MAX_LIMIT, getContactByEmail, getContactDetailsData, listContacts, parseContactsLimit, saveManualContact, toContactDetails } from "./utils";
-import { readJsonObject } from "@mailflare/plugin-sdk/host/lib/http/request";
-import { appGate } from "@mailflare/plugin-sdk/host/lib/apps/gate";
+import { readJsonObject } from "@genius/workspace-plugin-sdk/host/lib/http/request";
+import { appGate } from "@genius/workspace-plugin-sdk/host/lib/apps/gate";
 
 async function getHandler(request: Request) {
 	const env = getEnv();

@@ -2,7 +2,7 @@
 
 import { ContactsPage } from "./components/contacts-page";
 import ContactsSettingsPage from "./components/admin/general-settings";
-import { AppPageGate } from "@mailflare/plugin-sdk/host/plugins/app-page-gate";
+import { AppPageGate } from "@genius/workspace-plugin-sdk/host/plugins/app-page-gate";
 
 function ContactsRoutePage() {
 	return (

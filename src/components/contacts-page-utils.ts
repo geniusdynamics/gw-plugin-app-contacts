@@ -1,4 +1,4 @@
-import { authFetch } from "@mailflare/plugin-sdk/host/lib/auth/client";
+import { authFetch } from "@genius/workspace-plugin-sdk/host/lib/auth/client";
 import type {
 	ContactListItem,
 	ContactMutationResponse,

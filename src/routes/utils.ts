@@ -1,13 +1,13 @@
 import { and, asc, eq, or, sql } from "drizzle-orm";
-import { draftsVisibleTo } from "@mailflare/plugin-sdk/host/lib/email/draft-access";
-import { addressListIncludes } from "@mailflare/plugin-sdk/host/lib/email/address";
-import type { getDb } from "@mailflare/plugin-sdk/host/db";
-import { contactDetails, contacts, messages } from "@mailflare/plugin-sdk/host/db/schema";
-import { escapeLike, insensitiveLike } from "@mailflare/plugin-sdk/host/db/sql";
-import { parseStoredDetails } from "@mailflare/plugin-sdk/host/lib/contacts/details-utils";
-import type { ContactDetailsData } from "@mailflare/plugin-sdk/host/lib/contacts/details-types";
-import { getContactId } from "@mailflare/plugin-sdk/host/lib/contacts/utils";
-import { isMissingTableError } from "@mailflare/plugin-sdk/host/lib/database-errors";
+import { draftsVisibleTo } from "@genius/workspace-plugin-sdk/host/lib/email/draft-access";
+import { addressListIncludes } from "@genius/workspace-plugin-sdk/host/lib/email/address";
+import type { getDb } from "@genius/workspace-plugin-sdk/host/db";
+import { contactDetails, contacts, messages } from "@genius/workspace-plugin-sdk/host/db/schema";
+import { escapeLike, insensitiveLike } from "@genius/workspace-plugin-sdk/host/db/sql";
+import { parseStoredDetails } from "@genius/workspace-plugin-sdk/host/lib/contacts/details-utils";
+import type { ContactDetailsData } from "@genius/workspace-plugin-sdk/host/lib/contacts/details-types";
+import { getContactId } from "@genius/workspace-plugin-sdk/host/lib/contacts/utils";
+import { isMissingTableError } from "@genius/workspace-plugin-sdk/host/lib/database-errors";
 
 type Db = ReturnType<typeof getDb>;
 

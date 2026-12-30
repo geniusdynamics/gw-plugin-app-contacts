@@ -1,14 +1,14 @@
 import { NextResponse } from "next/server";
-import { getDb } from "@mailflare/plugin-sdk/host/db";
-import { requireUser } from "@mailflare/plugin-sdk/host/lib/auth/cookies";
-import { getEnv } from "@mailflare/plugin-sdk/host/lib/cloudflare";
-import { normalizeEmailAddress } from "@mailflare/plugin-sdk/host/lib/email/address";
+import { getDb } from "@genius/workspace-plugin-sdk/host/db";
+import { requireUser } from "@genius/workspace-plugin-sdk/host/lib/auth/cookies";
+import { getEnv } from "@genius/workspace-plugin-sdk/host/lib/cloudflare";
+import { normalizeEmailAddress } from "@genius/workspace-plugin-sdk/host/lib/email/address";
 import { addressesSeenInMailbox } from "../utils";
-import { BlockDomainError, blockContact, blockSenderDomain } from "@mailflare/plugin-sdk/host/lib/contacts/service";
-import { getMailboxAccessLevel } from "@mailflare/plugin-sdk/host/lib/mailboxes/access";
+import { BlockDomainError, blockContact, blockSenderDomain } from "@genius/workspace-plugin-sdk/host/lib/contacts/service";
+import { getMailboxAccessLevel } from "@genius/workspace-plugin-sdk/host/lib/mailboxes/access";
 import type { BlockContactRequest } from "./types";
-import { readJsonObject } from "@mailflare/plugin-sdk/host/lib/http/request";
-import { appGate } from "@mailflare/plugin-sdk/host/lib/apps/gate";
+import { readJsonObject } from "@genius/workspace-plugin-sdk/host/lib/http/request";
+import { appGate } from "@genius/workspace-plugin-sdk/host/lib/apps/gate";
 
 async function postHandler(request: Request) {
 	const env = getEnv();

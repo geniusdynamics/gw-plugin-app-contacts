@@ -1,9 +1,9 @@
 import { and, eq, notInArray, sql } from "drizzle-orm";
-import { getDb } from "@mailflare/plugin-sdk/host/db";
-import { contacts, mailboxAliases, mailboxes } from "@mailflare/plugin-sdk/host/db/schema";
-import { excluded } from "@mailflare/plugin-sdk/host/db/sql";
-import { getContactId } from "@mailflare/plugin-sdk/host/lib/contacts/utils";
-import { getMailboxDomainAddresses } from "@mailflare/plugin-sdk/host/lib/mailboxes/domain-addresses";
+import { getDb } from "@genius/workspace-plugin-sdk/host/db";
+import { contacts, mailboxAliases, mailboxes } from "@genius/workspace-plugin-sdk/host/db/schema";
+import { excluded } from "@genius/workspace-plugin-sdk/host/db/sql";
+import { getContactId } from "@genius/workspace-plugin-sdk/host/lib/contacts/utils";
+import { getMailboxDomainAddresses } from "@genius/workspace-plugin-sdk/host/lib/mailboxes/domain-addresses";
 
 /**
  * The contacts side of a card (spec 8.1, 8.2). A card owns the name of the contacts it links (`contacts.dav_card_id`);

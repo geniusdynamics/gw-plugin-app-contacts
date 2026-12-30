@@ -2,16 +2,16 @@
 
 import { useEffect, useState } from "react";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
-import { Plus, Search, UsersRound } from "@mailflare/plugin-sdk/host/components/icons";
-import { useLanguage } from "@mailflare/plugin-sdk/host/components/language-provider";
-import { useCompose } from "@mailflare/plugin-sdk/host/components/compose/compose-context";
-import { useSelectedMailbox } from "@mailflare/plugin-sdk/host/components/mailbox-provider";
-import { Button } from "@mailflare/plugin-sdk/host/components/ui/button";
-import { PageHeader } from "@mailflare/plugin-sdk/host/design-system";
-import { Input } from "@mailflare/plugin-sdk/host/components/ui/input";
-import { List } from "@mailflare/plugin-sdk/host/components/ui/list";
-import { SectionRowSkeleton } from "@mailflare/plugin-sdk/host/components/page-skeletons";
-import { formatEmailAddress } from "@mailflare/plugin-sdk/host/lib/email/address";
+import { Plus, Search, UsersRound } from "@genius/workspace-plugin-sdk/host/components/icons";
+import { useLanguage } from "@genius/workspace-plugin-sdk/host/components/language-provider";
+import { useCompose } from "@genius/workspace-plugin-sdk/host/components/compose/compose-context";
+import { useSelectedMailbox } from "@genius/workspace-plugin-sdk/host/components/mailbox-provider";
+import { Button } from "@genius/workspace-plugin-sdk/host/components/ui/button";
+import { PageHeader } from "@genius/workspace-plugin-sdk/host/design-system";
+import { Input } from "@genius/workspace-plugin-sdk/host/components/ui/input";
+import { List } from "@genius/workspace-plugin-sdk/host/components/ui/list";
+import { SectionRowSkeleton } from "@genius/workspace-plugin-sdk/host/components/page-skeletons";
+import { formatEmailAddress } from "@genius/workspace-plugin-sdk/host/lib/email/address";
 import { ContactDeleteDialog } from "./contact-delete-dialog";
 import { ContactEditDialog } from "./contact-edit-dialog";
 import { ContactRow } from "./contact-row";

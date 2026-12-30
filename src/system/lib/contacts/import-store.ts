@@ -1,12 +1,12 @@
 import { and, eq, inArray } from "drizzle-orm";
-import type { AppDatabase } from "@mailflare/plugin-sdk/host/db";
-import { contactDetails, contacts } from "@mailflare/plugin-sdk/host/db/schema";
-import { isMissingTableError } from "@mailflare/plugin-sdk/host/lib/database-errors";
-import { getPersonalAddresses } from "@mailflare/plugin-sdk/host/lib/profile/sync";
-import { importedContactEmails } from "@mailflare/plugin-sdk/host/lib/contacts/details-utils";
-import type { ContactImportBody, ContactImportSummary, ExistingContact } from "@mailflare/plugin-sdk/host/lib/contacts/import-store-types";
+import type { AppDatabase } from "@genius/workspace-plugin-sdk/host/db";
+import { contactDetails, contacts } from "@genius/workspace-plugin-sdk/host/db/schema";
+import { isMissingTableError } from "@genius/workspace-plugin-sdk/host/lib/database-errors";
+import { getPersonalAddresses } from "@genius/workspace-plugin-sdk/host/lib/profile/sync";
+import { importedContactEmails } from "@genius/workspace-plugin-sdk/host/lib/contacts/details-utils";
+import type { ContactImportBody, ContactImportSummary, ExistingContact } from "@genius/workspace-plugin-sdk/host/lib/contacts/import-store-types";
 import { chunk, CONTACTS_PER_INSERT, DETAILS_PER_INSERT, parseContactImportCards, planContactImport, SELECT_CHUNK, STATEMENTS_PER_BATCH } from "./import-store-utils";
-import { getContactId } from "@mailflare/plugin-sdk/host/lib/contacts/utils";
+import { getContactId } from "@genius/workspace-plugin-sdk/host/lib/contacts/utils";
 
 /** The `contact_details` migration has not been applied yet. */
 export class ContactDetailsUnavailableError extends Error {}

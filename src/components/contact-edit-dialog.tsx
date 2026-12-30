@@ -2,22 +2,22 @@
 
 import { useEffect, useState } from "react";
 import type { FormEvent } from "react";
-import { useLanguage } from "@mailflare/plugin-sdk/host/components/language-provider";
-import { Button } from "@mailflare/plugin-sdk/host/components/ui/button";
+import { useLanguage } from "@genius/workspace-plugin-sdk/host/components/language-provider";
+import { Button } from "@genius/workspace-plugin-sdk/host/components/ui/button";
 import {
 	Dialog,
 	DialogContent,
 	DialogDescription,
 	DialogHeader,
 	DialogTitle,
-} from "@mailflare/plugin-sdk/host/components/ui/dialog";
-import { Input } from "@mailflare/plugin-sdk/host/components/ui/input";
-import { Label } from "@mailflare/plugin-sdk/host/components/ui/label";
-import { parseAddress } from "@mailflare/plugin-sdk/host/lib/utils";
-import { ContactAvatarForm } from "@mailflare/plugin-sdk/host/components/contacts/contact-avatar-form";
-import type { ContactDetailsRecord } from "@mailflare/plugin-sdk/host/components/contacts/contact-details-types";
-import { fetchContactDetails } from "@mailflare/plugin-sdk/host/components/contacts/contact-details-utils";
-import { ContactImportedDetails } from "@mailflare/plugin-sdk/host/components/contacts/contact-imported-details";
+} from "@genius/workspace-plugin-sdk/host/components/ui/dialog";
+import { Input } from "@genius/workspace-plugin-sdk/host/components/ui/input";
+import { Label } from "@genius/workspace-plugin-sdk/host/components/ui/label";
+import { parseAddress } from "@genius/workspace-plugin-sdk/host/lib/utils";
+import { ContactAvatarForm } from "@genius/workspace-plugin-sdk/host/components/contacts/contact-avatar-form";
+import type { ContactDetailsRecord } from "@genius/workspace-plugin-sdk/host/components/contacts/contact-details-types";
+import { fetchContactDetails } from "@genius/workspace-plugin-sdk/host/components/contacts/contact-details-utils";
+import { ContactImportedDetails } from "@genius/workspace-plugin-sdk/host/components/contacts/contact-imported-details";
 import type { ContactEditDialogProps, ContactListItem } from "./contacts-page-types";
 import { createContact, renameContact } from "./contacts-page-utils";
 

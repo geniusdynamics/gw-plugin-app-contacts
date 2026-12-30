@@ -1,9 +1,9 @@
-import { RequestBodyTooLargeError } from "@mailflare/plugin-sdk/host/lib/http/errors";
-import { importedContactEmails, mergeContactDetails, mergeImportedContact, normalizeContactDetails, parseStoredDetails } from "@mailflare/plugin-sdk/host/lib/contacts/details-utils";
-import { googleCsvMapper, MAX_CSV_COLUMNS, MAX_CSV_FIELD } from "@mailflare/plugin-sdk/host/lib/contacts/google-csv";
-import type { ContactImportBody, ContactImportPlan, ExistingContact, ImportedCard } from "@mailflare/plugin-sdk/host/lib/contacts/import-store-types";
-import { getContactId } from "@mailflare/plugin-sdk/host/lib/contacts/utils";
-import { MAX_CARD_CHARS, parseVcard } from "@mailflare/plugin-sdk/host/lib/contacts/vcard";
+import { RequestBodyTooLargeError } from "@genius/workspace-plugin-sdk/host/lib/http/errors";
+import { importedContactEmails, mergeContactDetails, mergeImportedContact, normalizeContactDetails, parseStoredDetails } from "@genius/workspace-plugin-sdk/host/lib/contacts/details-utils";
+import { googleCsvMapper, MAX_CSV_COLUMNS, MAX_CSV_FIELD } from "@genius/workspace-plugin-sdk/host/lib/contacts/google-csv";
+import type { ContactImportBody, ContactImportPlan, ExistingContact, ImportedCard } from "@genius/workspace-plugin-sdk/host/lib/contacts/import-store-types";
+import { getContactId } from "@genius/workspace-plugin-sdk/host/lib/contacts/utils";
+import { MAX_CARD_CHARS, parseVcard } from "@genius/workspace-plugin-sdk/host/lib/contacts/vcard";
 
 /** Cards (or CSV rows) one request may carry. */
 export const MAX_REQUEST_ITEMS = 100;

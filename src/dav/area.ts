@@ -1,10 +1,10 @@
-import { addressBookCollectionId, etagSeqs } from "@mailflare/plugin-sdk/host/lib/dav/changes";
-import { collectionPath, etagOf, memberResponse, type DavContext, type Member } from "@mailflare/plugin-sdk/host/lib/dav/collections";
-import { el, LIST_PAGE, MAX_LISTED, NS, streamMultistatus } from "@mailflare/plugin-sdk/host/lib/dav/common";
-import { children, invalidFilter, MAX_REPORT_RESULTS, unsupportedFilter } from "@mailflare/plugin-sdk/host/lib/dav/reports";
-import type { DavAreaAdapter } from "@mailflare/plugin-sdk/host/lib/dav/area";
-import type { DavElement } from "@mailflare/plugin-sdk/host/lib/dav/xml";
-import { escapeXml, type DavResponse } from "@mailflare/plugin-sdk/host/lib/dav/xml-writer";
+import { addressBookCollectionId, etagSeqs } from "@genius/workspace-plugin-sdk/host/lib/dav/changes";
+import { collectionPath, etagOf, memberResponse, type DavContext, type Member } from "@genius/workspace-plugin-sdk/host/lib/dav/collections";
+import { el, LIST_PAGE, MAX_LISTED, NS, streamMultistatus } from "@genius/workspace-plugin-sdk/host/lib/dav/common";
+import { children, invalidFilter, MAX_REPORT_RESULTS, unsupportedFilter } from "@genius/workspace-plugin-sdk/host/lib/dav/reports";
+import type { DavAreaAdapter } from "@genius/workspace-plugin-sdk/host/lib/dav/area";
+import type { DavElement } from "@genius/workspace-plugin-sdk/host/lib/dav/xml";
+import { escapeXml, type DavResponse } from "@genius/workspace-plugin-sdk/host/lib/dav/xml-writer";
 import { deleteCard, putCard } from "./card-write";
 import { ensureSeeded } from "./contact-seed";
 import { cardMatches, CARD_CHUNK, countCards, listCards, liveCardNames, loadCardBodies, loadCardMetaByNames, MAX_CARDS, pageCards, planCardChunks, type Card, type CardMeta, type PropFilter, type TextMatch } from "./card-store";

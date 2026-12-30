@@ -56,7 +56,7 @@
 		"repository": "coworkinc/plugin-app-contacts"
 	},
 	"dependencies": {
-		"@mailflare/plugin-sdk": "*"
+		"@genius/workspace-plugin-sdk": "*"
 	},
 	"license": "MIT"
 }

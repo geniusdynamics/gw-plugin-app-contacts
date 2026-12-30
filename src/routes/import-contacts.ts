@@ -1,15 +1,15 @@
 import { NextResponse } from "next/server";
-import { getDb } from "@mailflare/plugin-sdk/host/db";
-import { requireSessionUser } from "@mailflare/plugin-sdk/host/lib/api/auth";
-import { hasValidSessionMutationOrigin } from "@mailflare/plugin-sdk/host/lib/auth/origin";
-import { getEnv } from "@mailflare/plugin-sdk/host/lib/cloudflare";
+import { getDb } from "@genius/workspace-plugin-sdk/host/db";
+import { requireSessionUser } from "@genius/workspace-plugin-sdk/host/lib/api/auth";
+import { hasValidSessionMutationOrigin } from "@genius/workspace-plugin-sdk/host/lib/auth/origin";
+import { getEnv } from "@genius/workspace-plugin-sdk/host/lib/cloudflare";
 import { ContactDetailsUnavailableError, importContacts } from "../system/lib/contacts/import-store";
 import { readContactImportBody } from "../system/lib/contacts/import-store-utils";
-import { RequestBodyTooLargeError } from "@mailflare/plugin-sdk/host/lib/http/errors";
-import { readJsonBody } from "@mailflare/plugin-sdk/host/lib/http/request";
-import { getMailboxAccessLevel } from "@mailflare/plugin-sdk/host/lib/mailboxes/access";
-import { appGate } from "@mailflare/plugin-sdk/host/lib/apps/gate";
-import { recordActivity } from "@mailflare/plugin-sdk/host/lib/activity/record";
+import { RequestBodyTooLargeError } from "@genius/workspace-plugin-sdk/host/lib/http/errors";
+import { readJsonBody } from "@genius/workspace-plugin-sdk/host/lib/http/request";
+import { getMailboxAccessLevel } from "@genius/workspace-plugin-sdk/host/lib/mailboxes/access";
+import { appGate } from "@genius/workspace-plugin-sdk/host/lib/apps/gate";
+import { recordActivity } from "@genius/workspace-plugin-sdk/host/lib/activity/record";
 
 const MAX_BODY_BYTES = 1024 * 1024;
 

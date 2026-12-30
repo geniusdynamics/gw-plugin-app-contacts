@@ -1,12 +1,12 @@
 "use client";
 
-import { Ban, Edit04, MailSend01, Trash2 } from "@mailflare/plugin-sdk/host/components/icons";
-import { useLanguage } from "@mailflare/plugin-sdk/host/components/language-provider";
-import { Button } from "@mailflare/plugin-sdk/host/components/ui/button";
-import { ListRow } from "@mailflare/plugin-sdk/host/components/ui/list";
-import { Tooltip } from "@mailflare/plugin-sdk/host/components/ui/tooltip";
-import { formatUserDate } from "@mailflare/plugin-sdk/host/lib/time/utils";
-import { ContactAvatar } from "@mailflare/plugin-sdk/host/components/contacts/contact-avatar";
+import { Ban, Edit04, MailSend01, Trash2 } from "@genius/workspace-plugin-sdk/host/components/icons";
+import { useLanguage } from "@genius/workspace-plugin-sdk/host/components/language-provider";
+import { Button } from "@genius/workspace-plugin-sdk/host/components/ui/button";
+import { ListRow } from "@genius/workspace-plugin-sdk/host/components/ui/list";
+import { Tooltip } from "@genius/workspace-plugin-sdk/host/components/ui/tooltip";
+import { formatUserDate } from "@genius/workspace-plugin-sdk/host/lib/time/utils";
+import { ContactAvatar } from "@genius/workspace-plugin-sdk/host/components/contacts/contact-avatar";
 import type { ContactRowProps } from "./contacts-page-types";
 import { CONTACT_COLUMNS } from "./contacts-page-utils";
 
